@@ -11,8 +11,9 @@
 
   To update
   - Website button: replace YOUR-WEBSITE-HERE below with her site.
-  - assets/city.svg is a snapshot of the contribution graph from Dec 2026 (203 in the last year, 845 all-time,
-    15-day streak, 192 commits, 42 repos). Edit the numbers in the file, or re-generate it, to refresh.
+  - assets/city.svg updates itself: .github/workflows/city.yml runs every day, reads her live GitHub data
+    (contribution graph, all-time total, longest streak, commits, repos, stars, PRs), rebuilds the city
+    and commits it. Run it any time from the Actions tab → "Refresh sunanda.city" → Run workflow.
   - The live visitor counter is the badge under the panel (komarev.com).
 -->
 
