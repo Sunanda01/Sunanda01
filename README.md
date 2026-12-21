@@ -10,7 +10,6 @@
     Keep these tags exactly as they are: adding a space or a blank line between them will show thin gaps.
 
   To update
-  - Website button: replace YOUR-WEBSITE-HERE below with her site.
   - assets/city.svg updates itself: .github/workflows/city.yml runs every day, reads her live GitHub data
     (contribution graph, all-time total, longest streak, commits, repos, stars, PRs), rebuilds the city
     and commits it. Run it any time from the Actions tab → "Refresh sunanda.city" → Run workflow.
@@ -21,7 +20,7 @@
 /><a href="https://www.linkedin.com/in/sunanda-sadhukhan"><img src="./assets/social-linkedin.svg" width="20.091664%" align="top" alt="LinkedIn"
 /></a><a href="mailto:sunandasadhukhan1@gmail.com"><img src="./assets/social-email.svg" width="11.577481%" align="top" alt="Email"
 /></a><a href="https://github.com/Sunanda01"><img src="./assets/social-github.svg" width="12.756681%" align="top" alt="GitHub"
-/></a><a href="https://YOUR-WEBSITE-HERE"><img src="./assets/social-website.svg" width="13.747115%" align="top" alt="Website"
+/></a><a href="https://sunandasadhukhan.netlify.app/"><img src="./assets/social-website.svg" width="13.747115%" align="top" alt="Website"
 /></a><img src="./assets/social-end.svg" width="41.777059%" align="top" alt="always happy to meet new people"
 /><img src="./assets/starchart.svg" width="100%" align="top" alt="Star chart: languages, frontend, AI/LLM, backend, databases, DevOps/cloud and microservices orbiting one core"
 /><img src="./assets/toolkit.svg" width="100%" align="top" alt="Constellations — every tool I navigate by"
